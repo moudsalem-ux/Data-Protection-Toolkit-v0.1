@@ -1,0 +1,9 @@
+id,question,evidence,answer,status,owner
+P01,Controller or processor role?,Contract and role analysis,,,
+P02,Processing purposes and instructions?,DPA,,,
+P03,Subprocessors and locations?,Vendor register,,,
+P04,International transfer mechanism and assessment?,Legal review,,,
+P05,Retention and deletion?,Deletion policy and test,,,
+P06,Security and incident notice?,Security evidence,,,
+P07,Rights request assistance?,Operational procedure,,,
+P08,Audit and termination?,Contract terms,,,

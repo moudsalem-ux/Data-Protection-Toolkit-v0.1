@@ -1,0 +1,11 @@
+# Privacy by design checklist
+- [ ] Document purpose and minimum necessary inputs.
+- [ ] Map all storage, browser caches, telemetry, logs and backups.
+- [ ] Default to minimal collection and restricted access.
+- [ ] Separate identifiers; assess reidentification risk.
+- [ ] Implement and test access, deletion and correction workflows.
+- [ ] Verify retention and disposal, including failure paths.
+- [ ] Review suppliers, transfers and security controls.
+- [ ] Document transparency and applicable lawful basis.
+- [ ] Assess impact and obtain review before significant changes.
+- [ ] Record evidence, residual risks and owner.

@@ -1,0 +1,2 @@
+# Legitimate interest assessment — where applicable
+Identify specific interest and who benefits. Test necessity: could a less intrusive alternative achieve it? Balance against individuals' rights, expectations, sensitivity and impact; record safeguards, transparency and objection mechanisms. Record conclusion and reviewer. Do not use this basis where unavailable, including public authorities performing official tasks under GDPR Article 6(1)(f). Check special-category conditions separately.
